@@ -1,0 +1,202 @@
+[
+ {
+  "name": "Taxable income",
+  "unit": "taxable",
+  "fields": [
+   {
+    "label": "Gross income",
+    "default": 32000.0
+   },
+   {
+    "label": "Deductions",
+    "default": 2500.0
+   },
+   {
+    "label": "Allowance",
+    "default": 1000.0
+   }
+  ],
+  "expr": "a-b-c"
+ },
+ {
+  "name": "Estimated tax",
+  "unit": "tax due",
+  "fields": [
+   {
+    "label": "Taxable income",
+    "default": 28500.0
+   },
+   {
+    "label": "Average rate (%)",
+    "default": 14.0
+   },
+   {
+    "label": "Credits",
+    "default": 300.0
+   }
+  ],
+  "expr": "a*b/100-c"
+ },
+ {
+  "name": "Refund estimate",
+  "unit": "refund",
+  "fields": [
+   {
+    "label": "Tax withheld",
+    "default": 4500.0
+   },
+   {
+    "label": "Tax due",
+    "default": 3690.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Monthly tax set-aside",
+  "unit": "per month",
+  "fields": [
+   {
+    "label": "Estimated annual tax",
+    "default": 4200.0
+   },
+   {
+    "label": "Months",
+    "default": 12.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Deduction total",
+  "unit": "total",
+  "fields": [
+   {
+    "label": "Work expenses",
+    "default": 1200.0
+   },
+   {
+    "label": "Donations",
+    "default": 500.0
+   },
+   {
+    "label": "Childcare",
+    "default": 800.0
+   },
+   {
+    "label": "Retirement",
+    "default": 1500.0
+   }
+  ],
+  "expr": "a+b+c+d"
+ },
+ {
+  "name": "Document completeness",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Documents ready",
+    "default": 9.0
+   },
+   {
+    "label": "Documents needed",
+    "default": 12.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Days to deadline",
+  "unit": "days",
+  "fields": [
+   {
+    "label": "Deadline day of year",
+    "default": 150.0
+   },
+   {
+    "label": "Today day of year",
+    "default": 120.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Freelance tax reserve",
+  "unit": "reserve",
+  "fields": [
+   {
+    "label": "Freelance income",
+    "default": 20000.0
+   },
+   {
+    "label": "Reserve rate (%)",
+    "default": 25.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Rental net income",
+  "unit": "net",
+  "fields": [
+   {
+    "label": "Rent received",
+    "default": 9600.0
+   },
+   {
+    "label": "Rental expenses",
+    "default": 2400.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Capital gain",
+  "unit": "gain",
+  "fields": [
+   {
+    "label": "Sale proceeds",
+    "default": 15000.0
+   },
+   {
+    "label": "Purchase cost",
+    "default": 10000.0
+   },
+   {
+    "label": "Fees",
+    "default": 300.0
+   }
+  ],
+  "expr": "a-b-c"
+ },
+ {
+  "name": "Childcare credit estimate",
+  "unit": "credit",
+  "fields": [
+   {
+    "label": "Childcare cost",
+    "default": 2400.0
+   },
+   {
+    "label": "Credit rate (%)",
+    "default": 50.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Filing time estimate",
+  "unit": "minutes",
+  "fields": [
+   {
+    "label": "Documents",
+    "default": 12.0
+   },
+   {
+    "label": "Minutes per document",
+    "default": 6.0
+   }
+  ],
+  "expr": "a*b"
+ }
+]
